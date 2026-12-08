@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="480" viewBox="0 0 1200 480" role="img" aria-labelledby="title desc">
+  <title id="title">Git操作マニュアル</title>
+  <desc id="desc">コミットとブランチをモチーフにしたマニュアルの表紙</desc>
+  <rect width="1200" height="480" rx="16" fill="#132c3b"/>
+  <rect x="0" y="0" width="18" height="480" fill="#e3ae68"/>
+  <path d="M805 0v480M990 0v480" stroke="#284857" stroke-width="1"/>
+  <path d="M720 330h100c70 0 78-150 150-150h230" fill="none" stroke="#e3ae68" stroke-width="5"/>
+  <path d="M720 330h480" fill="none" stroke="#6fa9a4" stroke-width="5"/>
+  <g fill="#132c3b" stroke-width="5">
+    <circle cx="805" cy="330" r="13" stroke="#6fa9a4"/>
+    <circle cx="965" cy="180" r="13" stroke="#e3ae68"/>
+    <circle cx="1095" cy="330" r="13" stroke="#6fa9a4"/>
+  </g>
+  <g font-family="sans-serif">
+    <text x="86" y="100" fill="#e3ae68" font-size="18" font-weight="700" letter-spacing="4">A PRACTICAL GUIDE</text>
+    <text x="86" y="205" fill="#fffdf8" font-size="72" font-weight="700">Git</text>
+    <text x="86" y="278" fill="#fffdf8" font-size="48" font-weight="700">FIELD GUIDE</text>
+    <path d="M86 316h72" stroke="#e3ae68" stroke-width="4"/>
+    <text x="86" y="371" fill="#c6d9d8" font-size="22">The essentials, step by step.</text>
+    <text x="86" y="423" fill="#86aaa9" font-size="16" letter-spacing="2">LOCAL WORKFLOW  /  BEGINNER'S EDITION</text>
+  </g>
+</svg>

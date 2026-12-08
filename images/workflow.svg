@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+  <title id="title">変更を記録するまでの流れ</title>
+  <desc id="desc">作業ツリーの変更をgit addでステージし、git commitで履歴に記録します。</desc>
+  <rect width="1200" height="300" rx="16" fill="#f3f6f4"/>
+  <g font-family="sans-serif">
+    <text x="45" y="48" fill="#55716e" font-size="16" font-weight="700" letter-spacing="2">THE LOCAL WORKFLOW</text>
+    <g fill="#fff" stroke="#d7e3df" stroke-width="2">
+      <rect x="45" y="90" width="275" height="145" rx="12"/>
+      <rect x="462" y="90" width="275" height="145" rx="12"/>
+      <rect x="880" y="90" width="275" height="145" rx="12"/>
+    </g>
+    <g fill="#173c48" font-size="25" font-weight="700">
+      <text x="182" y="151" text-anchor="middle">Working tree</text>
+      <text x="600" y="151" text-anchor="middle">Staging area</text>
+      <text x="1018" y="151" text-anchor="middle">History</text>
+    </g>
+    <g fill="#607b77" font-size="18" text-anchor="middle">
+      <text x="182" y="190">Edit files</text>
+      <text x="600" y="190">Choose changes</text>
+      <text x="1018" y="190">Save a commit</text>
+    </g>
+    <g fill="#a66c36" font-family="monospace" font-size="17" text-anchor="middle">
+      <text x="391" y="137">git add</text>
+      <text x="808" y="137">git commit</text>
+    </g>
+    <g fill="none" stroke="#c28c54" stroke-width="3">
+      <path d="M340 165h100m-12-9 12 9-12 9"/>
+      <path d="M757 165h100m-12-9 12 9-12 9"/>
+    </g>
+  </g>
+</svg>
